@@ -1,0 +1,34 @@
+.nav-item a {
+  color: #ffbd59;
+}
+
+.btn {
+  border-color: #ffbd59;
+  color: #ffbd59;
+}
+
+.btn:hover {
+  background-color: #ffbd59;
+  color: #204499;
+  border-color: transparent;
+}
+
+.btn:active {
+  background-color: #ffbd59 !important;
+  color: #152039 !important;
+  border-color: #ffbd59 !important;
+}
+
+.right-side button a {
+  color: #ffbd59;
+  text-decoration: none;
+}
+
+.right-side button a:hover {
+  color: #152039 !important;
+}
+
+footer {
+  background-color: #152039;
+  color: #ffbd59;
+}
